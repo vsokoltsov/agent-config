@@ -32,11 +32,11 @@ remove the old rule. Other skills and configuration files stay in place.
 A nonempty `~/.codex/AGENTS.override.md` can take precedence over the shared
 file. Keep the global file short to leave room for project instructions.
 
-The global guidelines use caveman mode by default. To load the optional
-caveman skill, install it in `~/.agents/skills/caveman/` for Codex and
-`~/.claude/skills/caveman/` for Claude Code. The installer does not manage
-these paths. If the skill is absent, the global guidelines still give the
-steps for short replies.
+The global guidelines use caveman mode by default. Run `skillfile install`
+from this checkout to install the version of Caveman in `Skillfile.lock`.
+The `Skillfile` sets the user skill paths for Claude Code, Codex, and Cursor.
+If the skill is absent, the global guidelines still give the steps for short
+replies.
 
 ## Update
 

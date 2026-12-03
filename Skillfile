@@ -1,0 +1,6 @@
+install  claude-code  global
+install-path  codex  skill  ~/.agents/skills
+install  cursor  global
+
+github  skill  caveman  akramsystems/caveman@a9cc1f7b82598852e8c6b8e599dde6ac2491b26e  skills/caveman
+

@@ -1,1 +1,4 @@
 .ruff_cache/
+# skillfile
+.skillfile/cache/
+.skillfile/conflict
