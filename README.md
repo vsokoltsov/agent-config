@@ -1,5 +1,12 @@
 # Shared Coding Guidelines
 
+[![Claude Code supported](https://img.shields.io/badge/Claude%20Code-supported-B85C38)](https://code.claude.com/docs/en/overview)
+[![Codex supported](https://img.shields.io/badge/Codex-supported-5457A6)](https://github.com/openai/codex)
+[![Skills managed with Skillfile](https://img.shields.io/badge/skills-Skillfile-257A73)](https://github.com/eljulians/skillfile)
+[![Installer requires Python 3.10 or later](https://img.shields.io/badge/Python-3.10%2B-306998)](#install)
+
+![Four robots with badges for OpenAI, Claude, OpenCode, and Cursor/Grok Build share skill cards in a sunlit workshop.](assets/cover.webp)
+
 This repository supplies global coding guidelines and language guidelines for
 Claude Code and Codex.
 
